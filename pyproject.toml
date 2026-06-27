@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drone-footage-toolkit"
+version = "1.0.0"
+description = "无人机素材批量处理工具"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Yu Jiachang"}]
+keywords = ["drone", "footage", "ffmpeg", "video", "uav"]
+
+[project.scripts]
+drone-toolkit = "drone_toolkit.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
